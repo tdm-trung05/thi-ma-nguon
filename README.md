@@ -1,1 +1,1 @@
-# Sua o local
+# Da giai quyet xung dot
